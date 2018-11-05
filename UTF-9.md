@@ -1,0 +1,1 @@
+On April 1st 2005, IEEE released the RFC4042 “UTF-9 and UTF-18 Efficient Transformation Formats of Unicode” 
