@@ -9,4 +9,5 @@ ECC算法和DH结合使用，用于密钥磋商，这个密钥交换算法称为
 4) Bob将B传递给Alice。同理，B的传递可以公开。
 5) Bob收到Alice传递的A，计算Q =b*A
 6) Alice收到Bob传递的B，计算Q`=a*B
+
 Alice、Bob双方即得Q=b*A=b*(a*G)=(b*a)*G=(a*b)*G=a*(b*G)=a*B=Q' (交换律和结合律)，即双方得到一致的密钥Q。 
